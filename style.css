@@ -1,0 +1,13 @@
+.external-style {
+    background-color: #e8f5e9;
+    border: 2px dashed #2e7d32;
+    border-radius: 10px;
+}
+
+.external-style h2 {
+    color: #2e7d32;
+}
+
+.external-style p {
+    font-style: italic;
+}
